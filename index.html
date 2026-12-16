@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Task Manager</h1>
+        <p>Organize your study tasks efficiently</p>
+    </header>
+
+    <main class="container">
+
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+
+                <input type="text" id="title"
+                       placeholder="Enter task title" required
+                       maxlength="150">
+
+                <textarea id="description"
+                          placeholder="Enter task description"></textarea>
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <div class="filter">
+                <label for="filterStatus">Filter Tasks:</label>
+
+                <select id="filterStatus">
+                    <option value="All">All Tasks</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                </select>
+            </div>
+
+            <div id="taskList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Task Manager</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
